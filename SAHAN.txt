@@ -1,1 +1,2 @@
 This is Sahan Rai. I'm currently learning git.
+I am a beginner.
